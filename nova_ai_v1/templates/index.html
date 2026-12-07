@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>NOVA AI — Your ideas, amplified</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">N</div><div><b>NOVA</b><small>AI ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-label">YOUR SPACE</div>
+      <div class="side-note">A smarter place to think, create and build.</div>
+      <div class="side-bottom"><span class="status-dot"></span> AI assistant interface</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><span class="mobile-brand">✦ NOVA AI</span><span class="model">NOVA · Assistant</span><span class="top-pill">Preview</span></header>
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="spark">✦</div>
+          <p class="eyebrow">WELCOME TO NOVA</p>
+          <h1>Your ideas,<br><em>amplified.</em></h1>
+          <p class="intro">Ask anything. Explore ideas. Build something great.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me create a simple business plan."><span>↗</span><b>Build a business</b><small>Turn an idea into a plan</small></button>
+            <button class="suggestion" data-prompt="Teach me something useful in 10 minutes."><span>✧</span><b>Learn something</b><small>Understand a new topic</small></button>
+            <button class="suggestion" data-prompt="Help me write a professional email."><span>✎</span><b>Write better</b><small>Make words work for you</small></button>
+            <button class="suggestion" data-prompt="Help me debug this code: "><span>⌘</span><b>Code with me</b><small>Think through a problem</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Message NOVA..." aria-label="Message NOVA"></textarea>
+          <button class="send" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="disclaimer">NOVA can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
