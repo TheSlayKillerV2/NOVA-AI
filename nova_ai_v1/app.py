@@ -107,11 +107,12 @@ def chat():
             "qwen/qwen3.8-27b" if has_image else "openai/gpt-oss-20b"
         )
 
-        response = client.chat.completions.create(
-            model=model,
-            messages=[system_message] + safe_messages,
-            temperature=0.7
-        )
+       response = client.chat.completions.create(
+    model=model,
+    messages=[system_message] + safe_messages,
+    temperature=0.7,
+    max_tokens=800
+)
 
         answer = response.choices[0].message.content or ""
         return jsonify({"reply": answer})
